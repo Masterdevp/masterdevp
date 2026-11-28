@@ -1,4 +1,4 @@
-<!-- BANNER SUPERIOR NEGRO & ROJO -->
+<!-- BANNER SUPERIOR -->
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0A,50:450A0A,100:DC2626&height=210&section=header&text=Master&fontSize=54&fontColor=FFFFFF&fontAlignY=38&desc=Blockchain%20%7C%20Local%20AI%20%7C%20DevOps%20%7C%20Value%20Investing&descAlignY=62&descSize=15&animation=fadeIn" alt="Banner Master" />
 
@@ -155,14 +155,6 @@ flowchart LR
   >
 </div>
 
-<br>
-
-<div align="center">
-  <img
-    width="95%"
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Masterdevp&bg_color=0A0A0A&color=EF4444&line=DC2626&point=FFFFFF&area=true&area_color=7F1D1D&hide_border=true"
-    alt="Gráfico de actividad de GitHub"
-  >
 </div>
 
 ---
